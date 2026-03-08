@@ -33,7 +33,7 @@
               outputHashes = {
                 # Run `nix build` once to get the correct hash from the error message,
                 # then replace the placeholder below.
-                "sly-0.0.2" = pkgs.lib.fakeHash;
+                "sly-0.0.2" = "sha256-GdkppkfYWSaBl9jgae90ST/sSHs2zxdm3DHmye4bCA8=";
               };
             };
 
